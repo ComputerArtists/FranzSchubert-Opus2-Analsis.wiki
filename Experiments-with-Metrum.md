@@ -99,3 +99,37 @@ John Cage broke down the traditional concept of meter and, through his minimalis
 [Franz Schubert](https://mrsloweterramarmusicclass.weebly.com/uploads/1/2/4/4/12446939/schubert.pdf)
 
 ### John Cage
+
+[John Cage](https://zkm.de/en/person/john-cage)
+
+[John Cage](https://pas.org/john-cage/)
+
+[John Cage 1912-1992](https://music.arts.uci.edu/abauer/7.3/notes/JOHN_CAGE.pdf)
+
+[Sounds like Silence](https://www.hgb-leipzig.de/daniels/Dieter-Daniels_Sounds-Like-Silence_2012.pdf)
+
+[The performative by John Cage](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.performancephilosophy.org/journal/article/download/357/502/3032&ved=2ahUKEwj1lrTX9ciQAxWmSPEDHXQpKGwQFnoECBwQAQ&usg=AOvVaw3q82kB6a7aIF4tN_QwCTAv)
+
+### IANNIX
+
+[IANNIX Homepage](https://www.iannix.org/en/whatisiannix/)
+
+[Development of IANNIX](https://cycling74.com/articles/recent-development-on-iannix-graphical-osc-sequencer)
+
+[IANNIX Documentation](https://www.iannix.org/download/documentation.pdf)
+
+[Compoosing with IANNIX](http://2017.xcoax.org/pdf/xcoax2017-Scordato.pdf)
+
+[IANNIX Aesthetic Symbolic Visualization ](https://hal.science/hal-03354322v1/document)
+
+### SuperCollider
+
+[SuperCollider Homepage](https://supercollider.github.io/)
+
+[SuperCollider](https://learn.bela.io/using-bela/languages/supercollider/)
+
+[A Gentle Introduction to SuperCollider](https://ccrma.stanford.edu/~ruviaro/texts/A_Gentle_Introduction_To_SuperCollider.pdf)
+
+[A Step by Step Guide to SuperCollider](https://opencourses.ionio.gr/modules/document/file.php/DAVA257/StepByStepS_IZ061003.pdf)
+
+[The big SuperCollider Tutorial](http://rhoadley.net/courses/tech_resources/supercollider/tutorials/cottle/CMSC7105.pdf)
